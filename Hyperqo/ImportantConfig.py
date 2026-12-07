@@ -14,7 +14,7 @@ class Config:
         self.head_num = 10
         self.input_size = 9
         self.hidden_size = 64
-        self.ip = "11.164.204.79"
+        self.ip = "localhost"
         self.port = 5432
         self.device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
         self.cpudevice = torch.device("cuda" if torch.cuda.is_available() else "cpu")

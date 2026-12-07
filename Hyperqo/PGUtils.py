@@ -191,4 +191,7 @@ class PGGRunner:
 
 from itertools import count
 from pathlib import Path
-pgrunner = PGGRunner(config.database,config.user,config.password,config.ip,config.port,need_latency_record=False,latency_file=config.latency_file)
+try:
+    pgrunner = PGGRunner(config.database,config.user,config.password,config.ip,config.port,need_latency_record=False,latency_file=config.latency_file)
+except psycopg2.Error:
+    pgrunner = None

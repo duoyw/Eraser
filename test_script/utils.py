@@ -3,7 +3,10 @@ import json
 import os
 from time import time
 from config import *
-import fcntl
+try:
+    import fcntl
+except ImportError:
+    fcntl = None
 import psycopg2
 
 
